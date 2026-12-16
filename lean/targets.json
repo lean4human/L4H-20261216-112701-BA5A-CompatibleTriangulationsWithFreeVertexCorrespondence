@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-112701-BA5A-CompatibleTriangulationsWithFreeVertexCorrespondence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c7a4de1fb07a285156c80501bb1b42a72681c9d7fb231c8cce0ec2f72355207a",
+      "source": {
+        "revision": "bee8323438d35be415f35bb5caba9d3e5351c0ad",
+        "path": "README.md",
+        "sha256": "b920f11036fd20f8b79cb60038d3742c1047dfb5ae6eb4eb5a6ce580eb702a8c",
+        "authors": [
+          "Oswin Aichholzer",
+          "Franz Aurenhammer",
+          "Ferran Hurtado",
+          "Hannes Krasser"
+        ],
+        "locator": "Problem 38, Statement and Status/Conjectures",
+        "prior_credit": "The Open Problems Project records the affirmative conjecture of Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser. The entry lists it as open."
+      },
+      "reading": {
+        "en": {
+          "statement": "Any two planar sets of the same size in general position with equally many hull vertices admit compatible straight-line triangulations.",
+          "title": "Compatible triangulations with a freely chosen vertex correspondence",
+          "value": "This isolates the freedom to select a correspondence while keeping every vertex in place."
+        },
+        "zh": {
+          "statement": "平面上任意两组一般位置点，只要总点数相同且凸包顶点数相同，就存在兼容的直线三角剖分。",
+          "title": "允许自由选取顶点对应的兼容三角剖分猜想",
+          "value": "该表述明确保留了选择顶点配对的自由，同时固定了所有顶点的位置。"
+        }
+      }
+    }
+  }
 }
