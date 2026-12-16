@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Three vertices give a single triangle on each side.",
+      "clause": "points",
+      "conclusion": "Supporting lines count exactly the hull vertices here. Nondegenerate triangular faces determine every lower face, so a common family after relabeling suffices.",
+      "definitions": "Both configurations use the same finite index type with at least three labels.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "Every pair of equal size admits its own permutation and common set of faces.",
+      "scope_and_credit": "The Open Problems Project records the affirmative conjecture of Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser. The entry lists it as open.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Three vertices give a single triangle on each side.",
+      "clause": "position",
+      "conclusion": "Supporting lines count exactly the hull vertices here. Nondegenerate triangular faces determine every lower face, so a common family after relabeling suffices.",
+      "definitions": "The determinants of triples of distinct labels must be nonzero on both sides.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "Every pair of equal size admits its own permutation and common set of faces.",
+      "scope_and_credit": "The Open Problems Project records the affirmative conjecture of Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser. The entry lists it as open.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Three vertices give a single triangle on each side.",
+      "clause": "hull",
+      "conclusion": "Supporting lines count exactly the hull vertices here. Nondegenerate triangular faces determine every lower face, so a common family after relabeling suffices.",
+      "definitions": "Supporting linear forms count the extreme points under general position.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "Every pair of equal size admits its own permutation and common set of faces.",
+      "scope_and_credit": "The Open Problems Project records the affirmative conjecture of Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser. The entry lists it as open.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Three vertices give a single triangle on each side.",
+      "clause": "match",
+      "conclusion": "Supporting lines count exactly the hull vertices here. Nondegenerate triangular faces determine every lower face, so a common family after relabeling suffices.",
+      "definitions": "The existential permutation relabels the second set before faces are compared.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "Every pair of equal size admits its own permutation and common set of faces.",
+      "scope_and_credit": "The Open Problems Project records the affirmative conjecture of Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser. The entry lists it as open.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Three vertices give a single triangle on each side.",
+      "clause": "faces",
+      "conclusion": "Supporting lines count exactly the hull vertices here. Nondegenerate triangular faces determine every lower face, so a common family after relabeling suffices.",
+      "definitions": "The identical indexed triples describe both meshes and determine all their edges.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "Every pair of equal size admits its own permutation and common set of faces.",
+      "scope_and_credit": "The Open Problems Project records the affirmative conjecture of Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser. The entry lists it as open.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1a27416a1e0afa9fbebb65bc6c48709811bd3b56c6c03a2d0b2b02075ddc201e",
+  "repository": "lean4human/L4H-20261216-112701-BA5A-CompatibleTriangulationsWithFreeVertexCorrespondence",
+  "reviewer_operation": "site-review-mLsNV8loXRYkNIfEGOhwyycftsQKGG0Ex3dpGJR2n1w",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed TOPP statement leaves vertex correspondence free. With at least three labels a repeated pair would give a zero determinant with a third label. Supporting lines count exactly the hull vertices here. Nondegenerate triangular faces determine every lower face, so a common family after relabeling suffices.",
+  "source_digest": "b920f11036fd20f8b79cb60038d3742c1047dfb5ae6eb4eb5a6ce580eb702a8c",
+  "target_id": "proposition"
+}

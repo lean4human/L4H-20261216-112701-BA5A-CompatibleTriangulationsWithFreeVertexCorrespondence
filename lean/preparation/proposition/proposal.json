@@ -1,0 +1,102 @@
+{
+  "clauses": [
+    {
+      "excerpt": "every two sets of $n$ planar points",
+      "id": "points",
+      "lean_fragment": "∀ (n : ℕ) (p q : Fin n → CTPoint), 3 ≤ n →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "in general position",
+      "id": "position",
+      "lean_fragment": "ctGeneral p → ctGeneral q →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "same number of points on their convex hulls",
+      "id": "hull",
+      "lean_fragment": "(ctBoundary p).ncard = (ctBoundary q).ncard →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "there is a bijection",
+      "id": "match",
+      "lean_fragment": "∃ f : Fin n ≃ Fin n, ctCompatible p (q ∘ f)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "maps the triangular faces\nof $T_1$ bijectively onto those of $T_2$",
+      "id": "faces",
+      "lean_fragment": "∃ T, ctMesh p (convexHull ℝ (Set.range p)) T ∧\n    ctMesh q (convexHull ℝ (Set.range q)) T",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-bee8323438d35be415f35bb5caba9d3e5351c0ad",
+  "reading": {
+    "en": {
+      "contribution": "This isolates the freedom to select a correspondence while keeping every vertex in place.",
+      "credit": "The Open Problems Project records the affirmative conjecture of Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser. The entry lists it as open.",
+      "motivation": "A morph between two drawings can use a shared pattern of triangular faces.",
+      "statement": "Any two planar sets of the same size in general position with equally many hull vertices admit compatible straight-line triangulations.",
+      "title": "Compatible triangulations with a freely chosen vertex correspondence"
+    },
+    "zh": {
+      "contribution": "该表述明确保留了选择顶点配对的自由，同时固定了所有顶点的位置。",
+      "credit": "开放问题项目记载了 Oswin Aichholzer、Franz Aurenhammer、Ferran Hurtado 和 Hannes Krasser 的肯定性猜想，条目将其列为未解决。",
+      "motivation": "图形变形可借助两幅图共有的三角面结构。",
+      "statement": "平面上任意两组一般位置点，只要总点数相同且凸包顶点数相同，就存在兼容的直线三角剖分。",
+      "title": "允许自由选取顶点对应的兼容三角剖分猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-112701-BA5A-CompatibleTriangulationsWithFreeVertexCorrespondence",
+  "review_scope": {
+    "boundary_cases": "Three noncollinear points form a single face. Inputs of size below three have unique lower dimensional complexes and satisfy the free assertion trivially.",
+    "correspondence": {
+      "conclusion": "Some vertex permutation lets both convex hulls use the same family of labelled triangular faces.",
+      "correspondence": "After reindexing the second point set by a permutation, the two triangulations have the same vertex triples. A separating three cycle cannot be included as a face over other vertices.",
+      "definitions": "A mesh covers its region exactly with nondegenerate closed triangles. All labels occur. Triangles intersect exactly in the convex hull of their shared labels. A common family of triples therefore identifies every face. A supporting linear functional detects hull boundary points.",
+      "hypotheses": "Each set has at least three distinct points and no collinear triple. Triangulations cover the convex hull, use all input points and have no extra vertices. Compatibility means a vertex bijection matching triangular faces in both directions.",
+      "reviewer": "site-review-mLsNV8loXRYkNIfEGOhwyycftsQKGG0Ex3dpGJR2n1w",
+      "scope": "Only the planar case is substantive. A cyclic hull bijection is not part of the data.",
+      "source_statement": "Any two planar sets of the same size in general position with equally many hull vertices admit compatible straight-line triangulations."
+    },
+    "dependencies": "Mathlib convex hull and finite cardinality. The cited conjecture supplies no hypotheses beyond the input geometry.",
+    "domains": "Two finite sets in the real plane, indexed by the same finite type. The hull is two dimensional.",
+    "nonvacuity": "Two convex quadrilaterals can be matched around their boundaries and cut along corresponding diagonals.",
+    "preparer": "site-publication-bee8323438d35be415f35bb5caba9d3e5351c0ad",
+    "reviewer": "site-review-mLsNV8loXRYkNIfEGOhwyycftsQKGG0Ex3dpGJR2n1w",
+    "source_sha256": "b920f11036fd20f8b79cb60038d3742c1047dfb5ae6eb4eb5a6ce580eb702a8c",
+    "target_digest": "c7a4de1fb07a285156c80501bb1b42a72681c9d7fb231c8cce0ec2f72355207a"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Oswin Aichholzer",
+      "Franz Aurenhammer",
+      "Ferran Hurtado",
+      "Hannes Krasser"
+    ],
+    "locator": "Problem 38, Statement and Status/Conjectures",
+    "path": "README.md",
+    "prior_credit": "The Open Problems Project records the affirmative conjecture of Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser. The entry lists it as open.",
+    "revision": "bee8323438d35be415f35bb5caba9d3e5351c0ad",
+    "sha256": "b920f11036fd20f8b79cb60038d3742c1047dfb5ae6eb4eb5a6ce580eb702a8c"
+  },
+  "source_digest": "b920f11036fd20f8b79cb60038d3742c1047dfb5ae6eb4eb5a6ce580eb702a8c",
+  "sources": {
+    "README.md": {
+      "sha256": "b920f11036fd20f8b79cb60038d3742c1047dfb5ae6eb4eb5a6ce580eb702a8c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Analysis.Convex.Hull\nimport Mathlib.Data.Set.Card\n\nabbrev CTPoint := ℝ × ℝ\n\ndef ctDet (a b c : CTPoint) : ℝ :=\n  (b.1 - a.1) * (c.2 - a.2) - (b.2 - a.2) * (c.1 - a.1)\n\ndef ctArea {I : Type} (p : I → CTPoint) (S : Set I) : Set CTPoint :=\n  convexHull ℝ (p '' S)\n\ndef ctMesh {I : Type} (p : I → CTPoint) (R : Set CTPoint) (T : Set (Set I)) : Prop :=\n  Function.Injective p ∧\n  (∀ S ∈ T, ∃ a b c, S = {a,b,c} ∧ ctDet (p a) (p b) (p c) ≠ 0) ∧\n  (∀ i, ∃ S ∈ T, i ∈ S) ∧\n  (∀ x, x ∈ R ↔ ∃ S ∈ T, x ∈ ctArea p S) ∧\n  ∀ S ∈ T, ∀ U ∈ T, ctArea p S ∩ ctArea p U = ctArea p (S ∩ U)\n\ndef ctGeneral {I : Type} (p : I → CTPoint) : Prop :=\n  Function.Injective p ∧\n  ∀ i j k, i ≠ j → j ≠ k → k ≠ i → ctDet (p i) (p j) (p k) ≠ 0\n\ndef ctBoundary {I : Type} (p : I → CTPoint) : Set I :=\n  {i | ∃ u v : ℝ, (u ≠ 0 ∨ v ≠ 0) ∧\n    ∀ j, u * (p j).1 + v * (p j).2 ≤ u * (p i).1 + v * (p i).2}\n\ndef ctCompatible {I : Type} (p q : I → CTPoint) : Prop :=\n  ∃ T, ctMesh p (convexHull ℝ (Set.range p)) T ∧\n    ctMesh q (convexHull ℝ (Set.range q)) T\n\ndef wishpool_target_prop : Prop :=\n  ∀ (n : ℕ) (p q : Fin n → CTPoint), 3 ≤ n →\n    ctGeneral p → ctGeneral q →\n    (ctBoundary p).ncard = (ctBoundary q).ncard →\n    ∃ f : Fin n ≃ Fin n, ctCompatible p (q ∘ f)",
+    "state": "preparing",
+    "target_digest": "c7a4de1fb07a285156c80501bb1b42a72681c9d7fb231c8cce0ec2f72355207a"
+  },
+  "target_id": "proposition"
+}
